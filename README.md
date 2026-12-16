@@ -26,10 +26,17 @@
 
 ## Screenshots
 
-| Result page                | Dashboard                        |
-| -------------------------- | -------------------------------- |
-| ![Result](docs/result.png) | ![Dashboard](docs/dashboard.png) |
+### Landing Page
+![Landing Page](docs/landingPage.png)
 
+### Link Checking Result
+![Link Checking Result](docs/ResultPage.png)
+
+### Message Checking Result
+![Message Checking Result](docs/MessageCheckingPage.jpg)
+
+### Dashboard
+![Dashboard](docs/DashboardPage.png)
 ## Tech stack
 
 | Layer           | Technology                                               |

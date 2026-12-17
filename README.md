@@ -6,7 +6,7 @@
 
 > The backend runs on a free hosting plan and sleeps when idle. The first check after a quiet period can take up to a minute while it wakes up.
 
-![ShieldCheck landing page](docs/landing.png)
+
 
 ## Features
 
